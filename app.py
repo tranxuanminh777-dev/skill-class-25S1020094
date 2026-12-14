@@ -34,7 +34,18 @@ def xem_lop():
 
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
-    pass
+    old_l = _tim_lop(lop_cu)
+    new_l = _tim_lop(lop_moi)
+    if old_l is None or new_l is None:
+        return False
+    if ma_sv not in old_l["ds_sv"]:
+        return False
+    if len(new_l["ds_sv"]) >= new_l["si_so"] or ma_sv in new_l["ds_sv"]:
+        return False
+
+    old_l["ds_sv"].remove(ma_sv)
+    new_l["ds_sv"].append(ma_sv)
+    return True
 
 
 if __name__ == "__main__":
