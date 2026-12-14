@@ -7,8 +7,21 @@ lop = [
 ]
 
 
+def _tim_lop(ma_lop):
+    for l in lop:
+        if l["ma"] == ma_lop:
+            return l
+    return None
+
+
 def dang_ky(ma_lop, ma_sv):
-    pass
+    l = _tim_lop(ma_lop)
+    if l is None:
+        return False
+    if ma_sv in l["ds_sv"] or len(l["ds_sv"]) >= l["si_so"]:
+        return False
+    l["ds_sv"].append(ma_sv)
+    return True
 
 
 def xem_lop():
