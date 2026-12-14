@@ -34,3 +34,8 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
 
 if __name__ == "__main__":
     print("Đăng ký lớp kỹ năng")
+    print("L01 hợp lệ:", dang_ky("L01", "SV01"))
+    print("L01 trùng SV:", dang_ky("L01", "SV01"))
+    print("L01 SV2 hợp lệ:", dang_ky("L01", "SV02"))
+    print("L01 đủ sĩ số:", dang_ky("L01", "SV03"))
+    print("Lớp không tồn tại:", dang_ky("L99", "SV04"))
