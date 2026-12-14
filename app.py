@@ -44,3 +44,6 @@ if __name__ == "__main__":
     print("L01 SV2 hợp lệ:", dang_ky("L01", "SV02"))
     print("L01 đủ sĩ số:", dang_ky("L01", "SV03"))
     print("Lớp không tồn tại:", dang_ky("L99", "SV04"))
+    dang_ky("L02", "SV05")
+    tong_hoc_phi = xem_lop()
+    print("Tổng học phí đã thu:", tong_hoc_phi)
